@@ -1,12 +1,12 @@
-# HaikosClean
+# Haikos Clean
 
 Ứng dụng cho máy Mac, tìm và dọn cache, phiên làm việc cũ của AI agent, thư mục build và model AI chạy trên máy mà các công cụ lập trình để lại.
 
 Bạn xem từng mục trước. Hầu hết lần dọn đều chuyển vào Thùng rác, nên nếu chọn nhầm vẫn lấy lại được từ Khôi phục.
 
-![Trang chính HaikosClean 1.1.0: nút Quét máy này, thẻ gợi ý dọn cache tự tạo lại được, và các mức Dọn đủ chỗ 10, 20, 50 GB. Dữ liệu mẫu, không phải máy thật.](docs/screenshot-vi.png)
+![Trang chính Haikos Clean 1.1.0: nút Quét máy này, thẻ gợi ý dọn cache tự tạo lại được, và các mức Dọn đủ chỗ 10, 20, 50 GB. Dữ liệu mẫu, không phải máy thật.](docs/screenshot-vi.png)
 
-HaikosClean do [Haikotek](https://haikotek.com/en) làm ra. App chạy trên **Mac dùng Apple silicon** và **macOS 12 Monterey trở lên**. Trang này mô tả phiên bản **1.1.0**. App có trên [Mac App Store](https://apps.apple.com/app/haikos-clean/id6823184912). Kho này chỉ dùng để **phát hành và theo dõi issue**; mã nguồn không được công bố ở đây.
+Haikos Clean do [Haikotek](https://haikotek.com/en) làm ra. App chạy trên **Mac dùng Apple silicon** và **macOS 12 Monterey trở lên**. Trang này mô tả phiên bản **1.1.0**. App có trên [Mac App Store](https://apps.apple.com/app/haikos-clean/id6823184912). Kho này chỉ dùng để **phát hành và theo dõi issue**; mã nguồn không được công bố ở đây.
 
 [English](README.md)
 
@@ -76,7 +76,7 @@ Những thứ sau không bao giờ được đưa ra để dọn:
 
 ### Tải trực tiếp
 
-Tải file `.dmg` đã ký và notarize ở [bản phát hành mới nhất](https://github.com/HaikoTek/haikos-clean-app/releases/latest), mở ra rồi kéo HaikosClean vào Applications. App tự kiểm tra bản mới (HaikosClean → Kiểm tra bản cập nhật…) và chỉ cài bản cập nhật có chữ ký của Haikotek.
+Tải file `.dmg` đã ký và notarize ở [bản phát hành mới nhất](https://github.com/HaikoTek/haikos-clean-app/releases/latest), mở ra rồi kéo Haikos Clean vào Applications. App tự kiểm tra bản mới (Haikos Clean → Kiểm tra bản cập nhật…) và chỉ cài bản cập nhật có chữ ký của Haikotek.
 
 ### Homebrew
 
@@ -118,7 +118,7 @@ Chi tiết: [Chính sách quyền riêng tư](https://haikosclean.haikotek.com/v
 
 Hãy [mở một issue](https://github.com/HaikoTek/haikos-clean-app/issues/new) trên kho này. Một báo cáo ngắn là đủ nếu có:
 
-- Phiên bản app (HaikosClean → Giới thiệu về HaikosClean)
+- Phiên bản app (Haikos Clean → Giới thiệu về Haikos Clean)
 - Phiên bản macOS
 - Bạn đang dùng bản nào: Mac App Store, tải trực tiếp, hay Homebrew
 - Các bước tái hiện, và bạn kỳ vọng điều gì
@@ -131,7 +131,7 @@ Dùng **Gửi góp ý** trong app, hoặc email [info@haikotek.com](mailto:info@
 
 ## Giấy phép
 
-HaikosClean là ứng dụng độc quyền của CÔNG TY TNHH HAIKOTEK (HAIKOTEK COMPANY LIMITED). Kho này dùng để phát hành và theo dõi issue, không chứa mã nguồn.
+Haikos Clean là ứng dụng độc quyền của CÔNG TY TNHH HAIKOTEK (HAIKOTEK COMPANY LIMITED). Kho này dùng để phát hành và theo dõi issue, không chứa mã nguồn.
 
 Bản Mac App Store tuân theo [Thoả thuận cấp phép ứng dụng được cấp phép của Apple](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/). Bản tải trực tiếp tuân theo [Điều khoản](https://haikosclean.haikotek.com/vi/terms) và [Chính sách hoàn tiền](https://haikosclean.haikotek.com/vi/refund) trên trang sản phẩm.
 

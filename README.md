@@ -1,12 +1,12 @@
-# HaikosClean
+# Haikos Clean
 
 A Mac app that finds and cleans the caches, old agent sessions, build folders and local AI models that AI coding tools and developer toolchains leave behind.
 
 You review each item first. Most cleanups go to the Trash, so a wrong pick can come back from Restore.
 
-![HaikosClean 1.1.0 Home: a Scan this Mac button, a card for caches that rebuild on their own, and Make Room sizes of 10, 20 and 50 GB. Sample data, not a real Mac.](docs/screenshot.png)
+![Haikos Clean 1.1.0 Home: a Scan this Mac button, a card for caches that rebuild on their own, and Make Room sizes of 10, 20 and 50 GB. Sample data, not a real Mac.](docs/screenshot.png)
 
-HaikosClean is made by [Haikotek](https://haikotek.com/en). It runs on a **Mac with Apple silicon** and **macOS 12 Monterey or later**. This page describes version **1.1.0**. The app is on the [Mac App Store](https://apps.apple.com/app/haikos-clean/id6823184912). This repository hosts **releases and issues only**; the source code is not published here.
+Haikos Clean is made by [Haikotek](https://haikotek.com/en). It runs on a **Mac with Apple silicon** and **macOS 12 Monterey or later**. This page describes version **1.1.0**. The app is on the [Mac App Store](https://apps.apple.com/app/haikos-clean/id6823184912). This repository hosts **releases and issues only**; the source code is not published here.
 
 [Tiếng Việt](README.vi.md)
 
@@ -76,7 +76,7 @@ These are never offered for cleaning:
 
 ### Direct download
 
-Download the signed and notarized `.dmg` from the [latest release](https://github.com/HaikoTek/haikos-clean-app/releases/latest), open it and drag HaikosClean to Applications. The app checks for updates itself (HaikosClean → Check for Updates…) and installs only updates signed by Haikotek.
+Download the signed and notarized `.dmg` from the [latest release](https://github.com/HaikoTek/haikos-clean-app/releases/latest), open it and drag Haikos Clean to Applications. The app checks for updates itself (Haikos Clean → Check for Updates…) and installs only updates signed by Haikotek.
 
 ### Homebrew
 
@@ -118,7 +118,7 @@ Full details: [Privacy Policy](https://haikosclean.haikotek.com/privacy).
 
 Please [open an issue](https://github.com/HaikoTek/haikos-clean-app/issues/new) on this repository. A short report is enough if it includes:
 
-- App version (HaikosClean → About HaikosClean)
+- App version (Haikos Clean → About Haikos Clean)
 - macOS version
 - Which build you are using: Mac App Store, direct download, or Homebrew
 - Steps to reproduce, and what you expected
@@ -131,7 +131,7 @@ Use **Send feedback** in the app, or email [info@haikotek.com](mailto:info@haiko
 
 ## License
 
-HaikosClean is a proprietary app by HAIKOTEK COMPANY LIMITED (Công ty TNHH Haikotek). This repository hosts releases and issue tracking; it does not contain the source code.
+Haikos Clean is a proprietary app by HAIKOTEK COMPANY LIMITED (Công ty TNHH Haikotek). This repository hosts releases and issue tracking; it does not contain the source code.
 
 The Mac App Store version is licensed under [Apple's Licensed Application End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/). The direct download is covered by the [Terms](https://haikosclean.haikotek.com/terms) and [Refund Policy](https://haikosclean.haikotek.com/refund) on the product site.
 
