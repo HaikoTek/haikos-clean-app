@@ -1,12 +1,12 @@
-# Haikos Clean
+# HaikosClean
 
 A Mac app that finds and cleans the caches, old agent sessions, build folders and local AI models that AI coding tools and developer toolchains leave behind.
 
 You review each item first. Most cleanups go to the Trash, so a wrong pick can come back from Restore.
 
-![Haikos Clean 1.1.0 Home: a Scan this Mac button, a card for caches that rebuild on their own, and Make Room sizes of 10, 20 and 50 GB. Sample data, not a real Mac.](docs/screenshot.png)
+![HaikosClean 1.1.0 Home: a Scan this Mac button, a card for caches that rebuild on their own, and Make Room sizes of 10, 20 and 50 GB. Sample data, not a real Mac.](docs/screenshot.png)
 
-Haikos Clean is made by [Haikotek](https://haikotek.com/en). It runs on a **Mac with Apple silicon** and **macOS 12 Monterey or later**. This page describes version **1.1.0**. The app is on the [Mac App Store](https://apps.apple.com/app/haikos-clean/id6823184912). This repository hosts **releases and issues only**; the source code is not published here.
+HaikosClean is made by [Haikotek](https://haikotek.com/en). It runs on a **Mac with Apple silicon** and **macOS 12 Monterey or later**. This page describes version **1.1.0**. The app is on the [Mac App Store](https://apps.apple.com/app/haikos-clean/id6823184912). This repository hosts **releases and issues only**; the source code is not published here.
 
 [Tiếng Việt](README.vi.md)
 
@@ -68,7 +68,7 @@ These are never offered for cleaning:
 
 ## Install
 
-**Requires** a Mac with Apple silicon and macOS 12 Monterey or later. Free to download. The Mac App Store and direct builds are the same app, with a separate purchase for each store.
+**Requires** macOS 12 Monterey or later. The Mac App Store version runs on Apple silicon; the direct download is a universal app for Apple silicon and Intel Macs. Free to download. Both are the same app, with a separate purchase for each store.
 
 ### Mac App Store
 
@@ -76,17 +76,15 @@ These are never offered for cleaning:
 
 ### Direct download
 
-The notarized `.dmg` is not published yet. When it is, it will be on [haikosclean.haikotek.com](https://haikosclean.haikotek.com). Until then, use the Mac App Store.
+Download the signed and notarized `.dmg` from the [latest release](https://github.com/HaikoTek/haikos-clean-app/releases/latest), open it and drag HaikosClean to Applications. The app checks for updates itself (HaikosClean → Check for Updates…) and installs only updates signed by Haikotek.
 
-### Homebrew (coming soon)
-
-The website lists this command, available once the direct `.dmg` and the `haikotek/tap` tap are published:
+### Homebrew
 
 ```bash
 brew install --cask haikotek/tap/haikos-clean
 ```
 
-Until then, use the Mac App Store or the website.
+Update with `brew upgrade --cask haikos-clean`. The app tells you when a new version is out.
 
 With Homebrew, the `haikos` command is also on your `PATH`. `haikos clean` prints a plan and exits without deleting anything; add `--yes` to run it. Docker is never on that plan.
 
@@ -98,12 +96,11 @@ Both versions include scan, clean to the Trash, Restore, protected folders, Secr
 
 | | Mac App Store | Direct download |
 | --- | --- | --- |
-| Pro price | $19.99 one-time (US price; Apple shows the price for your country) | $19 once (USD; tax or VAT may be added) |
+| Pro price | $19.99 one-time (US price; Apple shows the price for your country) | Launch offer: for the first 30 days, email [info@haikotek.com](mailto:info@haikotek.com) for a Pro code |
 | License | Pro on every Mac signed in to your Apple Account, with Family Sharing for up to 5 family members | One license for up to 3 Macs, no renewal |
 | Trial | 14 days, once per Apple Account | 14 days, once per device |
 | Free cleaning | Caches that rebuild themselves, without a cap; everything else up to 5 GB every 30 days | No cleaning cap |
 | Make Room on Free | 3 runs | The plan is visible; Pro runs it |
-| Refund | Through Apple at [reportaproblem.apple.com](https://reportaproblem.apple.com) | Full refund within 30 days: email [info@haikotek.com](mailto:info@haikotek.com) from your receipt address |
 
 Purchases stay in their store: an App Store purchase unlocks the App Store version; a direct license unlocks the direct download.
 
@@ -121,7 +118,7 @@ Full details: [Privacy Policy](https://haikosclean.haikotek.com/privacy).
 
 Please [open an issue](https://github.com/HaikoTek/haikos-clean-app/issues/new) on this repository. A short report is enough if it includes:
 
-- App version (Haikos Clean → About Haikos Clean)
+- App version (HaikosClean → About HaikosClean)
 - macOS version
 - Which build you are using: Mac App Store, direct download, or Homebrew
 - Steps to reproduce, and what you expected
@@ -134,7 +131,7 @@ Use **Send feedback** in the app, or email [info@haikotek.com](mailto:info@haiko
 
 ## License
 
-Haikos Clean is a proprietary app by HAIKOTEK COMPANY LIMITED (Công ty TNHH Haikotek). This repository hosts releases and issue tracking; it does not contain the source code.
+HaikosClean is a proprietary app by HAIKOTEK COMPANY LIMITED (Công ty TNHH Haikotek). This repository hosts releases and issue tracking; it does not contain the source code.
 
 The Mac App Store version is licensed under [Apple's Licensed Application End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/). The direct download is covered by the [Terms](https://haikosclean.haikotek.com/terms) and [Refund Policy](https://haikosclean.haikotek.com/refund) on the product site.
 
