@@ -1,49 +1,59 @@
 # Haikos Clean
 
-A Mac app that finds and cleans the caches, old agent sessions, and build folders that AI coding tools and developer toolchains leave behind.
+A Mac app that finds and cleans the caches, old agent sessions, build folders and local AI models that AI coding tools and developer toolchains leave behind.
 
 You review each item first. Most cleanups go to the Trash, so a wrong pick can come back from Restore.
 
-![Haikos Clean — Haikos Clean scanning a Mac](docs/screenshot.png)
+![Haikos Clean 1.1.0 Home: a Scan this Mac button, a card for caches that rebuild on their own, and Make Room sizes of 10, 20 and 50 GB. Sample data, not a real Mac.](docs/screenshot.png)
 
-Haikos Clean is made by [Haikotek](https://haikotek.com/en). It runs on a **Mac with Apple silicon** and **macOS 12 Monterey or later**. Version **1.0.3** is available on the [Mac App Store](https://apps.apple.com/app/id6823184912). This repository hosts **releases and issues only**; the source code is not published here.
+Haikos Clean is made by [Haikotek](https://haikotek.com/en). It runs on a **Mac with Apple silicon** and **macOS 12 Monterey or later**. This page describes version **1.1.0**. The app is on the [Mac App Store](https://apps.apple.com/app/haikos-clean/id6823184912). This repository hosts **releases and issues only**; the source code is not published here.
 
-## What it cleans
+[Tiếng Việt](README.vi.md)
 
-The app scans leftovers from developer and AI coding tools, explains each one, and moves only what you pick. Protected folders are never offered.
+## What it does
 
-**AI coding tools**
+The app scans leftovers from developer and AI coding tools, explains each one, and moves only what you pick. After a scan, Review groups what it found and ticks nothing for you. Every row says what it is, what you lose and whether it comes back. Protected folders are never offered.
 
-- Cursor — caches, update downloads, workspace storage, and agent sessions
-- Claude Code — caches and project transcripts
-- Codex — downloaded runtimes, older rollouts, and abandoned worktrees
+**Home, Review and Make Room**
+
+- One Scan button on Home. If caches that rebuild on their own are found, a card offers them and opens the review sheet first.
+- Make Room: pick 10, 20 or 50 GB; Haikos ticks the safest items first, and remembers what you put back.
+- Old Projects: rebuildable folders such as `node_modules`, `target`, `.venv` and `.build` in projects idle for more than 60 days. Source code stays put.
+
+**AI coding tools and local models**
+
+- Caches, finished worktrees, old chats and orphan hooks from 16 AI coding tools, including Cursor, Claude Code and Codex
+- Local AI models from Hugging Face and LM Studio, listed and never pre-ticked
+- Ollama models shown by size, with a copyable `ollama rm` command — those models can share files, so they are not deleted by hand
 
 **Xcode and iOS**
 
-- DerivedData and the Swift package cache
-- Device Support files
-- iOS Simulators (held for 7 days in the Safety Net, restorable until then)
-- Archives (also held in the Safety Net)
+- Xcode Deep Clean: DerivedData, SwiftUI Previews, Device Support and archives. Archives of builds you shipped stay locked.
+- iOS Simulators, held for 7 days in the Safety Net and restorable until then
 
-**JavaScript and web**
+**JavaScript and other toolchains**
 
-- `node_modules`
-- npm, pnpm, Yarn, and Bun caches
-- Next.js (`.next`), Turborepo (`.turbo`), and `dist` build output
-
-**Other languages and tools**
-
+- `node_modules`, and npm, pnpm, Yarn and Bun caches
+- Next.js (`.next`), Turborepo (`.turbo`) and `dist` build output
 - Cargo registry cache and Rust `target` folders
 - pip cache and Python virtualenvs
-- Gradle caches, Android system images, the NDK, and Android AVDs
+- Gradle caches, Android system images, the NDK and Android AVDs
 - CocoaPods cache and `Pods` folders
 - Flutter pub cache and SDK
 - Homebrew cache
-- Docker images (the app asks first; removed images cannot be put back from the Trash)
 - Shared app and tool caches
-- Large, old files in Desktop and Downloads — moved only when you pick them
+- Large, old files in Desktop and Downloads, moved only when you pick them
 
-Projects that are open in an editor or a coding agent are left alone. iOS Simulators and Xcode Archives wait in the Safety Net instead of going straight to the Trash.
+**Disk Map, Project Map, Secrets and Restore**
+
+- Disk Map of what Haikos measured, and Project Map of every code project as a bar you can read at a glance
+- Machine status and free space in the menu bar, on every plan
+- Secrets: 15 groups of key-file places, shown by a short fingerprint, with an optional Touch ID lock. They are never offered for cleaning.
+- Restore timeline with Put back and the days left, plus a Weekly report
+
+Projects that are open in an editor or a coding agent are left alone.
+
+Some tools, such as Docker, cannot be cleaned from inside the App Store sandbox. For those, the app shows the official Terminal command so you can run it yourself. The disk image Docker Desktop uses is never moved to the Trash. On the direct download, unused images can be removed in Pro after you confirm; nothing those commands delete can be put back.
 
 ## What it never touches
 
@@ -62,13 +72,11 @@ These are never offered for cleaning:
 
 ### Mac App Store
 
-[Download on the Mac App Store](https://apps.apple.com/app/id6823184912)
+[Download on the Mac App Store](https://apps.apple.com/app/haikos-clean/id6823184912)
 
 ### Direct download
 
-Get the notarized `.dmg` from [haikosclean.haikotek.com](https://haikosclean.haikotek.com).
-
-Direct checkout is not open yet. If you want a direct license, email [info@haikotek.com](mailto:info@haikotek.com).
+The notarized `.dmg` is not published yet. When it is, it will be on [haikosclean.haikotek.com](https://haikosclean.haikotek.com). Until then, use the Mac App Store.
 
 ### Homebrew (coming soon)
 
@@ -80,31 +88,32 @@ brew install --cask haikotek/tap/haikos-clean
 
 Until then, use the Mac App Store or the website.
 
-With Homebrew, the `haikos` command is also on your `PATH`. `haikos clean` prints a plan and exits without deleting anything; add `--yes` to run it.
+With Homebrew, the `haikos` command is also on your `PATH`. `haikos clean` prints a plan and exits without deleting anything; add `--yes` to run it. Docker is never on that plan.
 
 ## Free and Pro
 
-Prices below are from [the pricing page](https://haikosclean.haikotek.com/pro) as of 26 November 2026 (Asia/Saigon). Check that page for the current figures.
+Prices below are from [the pricing page](https://haikosclean.haikotek.com/pro) as of 3 December 2026 (Asia/Saigon). Check that page for the current figures.
 
-Both versions include scan, clean to the Trash, Restore, protected folders, finding secrets, and Desktop & Downloads. Pro is a **one-time purchase**, with a 14-day trial that ends on its own and charges nothing.
+Both versions include scan, clean to the Trash, Restore, protected folders, Secrets, the disk forecast in the menu bar, and Desktop & Downloads. Pro is a **one-time purchase**, with a 14-day trial that ends on its own and charges nothing.
 
 | | Mac App Store | Direct download |
 | --- | --- | --- |
-| Pro price | $19.99 one-time (US price; Apple shows the price for your country) | $19 one-time (USD; tax or VAT may be added) |
-| License | Pro on every Mac signed in to your Apple Account, with Family Sharing | One license for up to 3 Macs |
+| Pro price | $19.99 one-time (US price; Apple shows the price for your country) | $19 once (USD; tax or VAT may be added) |
+| License | Pro on every Mac signed in to your Apple Account, with Family Sharing for up to 5 family members | One license for up to 3 Macs, no renewal |
 | Trial | 14 days, once per Apple Account | 14 days, once per device |
+| Free cleaning | Caches that rebuild themselves, without a cap; everything else up to 5 GB every 30 days | No cleaning cap |
+| Make Room on Free | 3 runs | The plan is visible; Pro runs it |
+| Refund | Through Apple at [reportaproblem.apple.com](https://reportaproblem.apple.com) | Full refund within 30 days: email [info@haikotek.com](mailto:info@haikotek.com) from your receipt address |
 
-The direct license keeps working with no renewal. New AI tools are included for 1 year, then $12 / year only if you want more. Purchases stay in their store: an App Store purchase unlocks the App Store version; a direct license unlocks the direct download.
+Purchases stay in their store: an App Store purchase unlocks the App Store version; a direct license unlocks the direct download.
 
-Pro adds unlimited Make Room, saved AI chat copies for every project, unlimited Freeze, hiding a found key in place, your own reclaim rules, and a disk forecast in the menu bar. Autopilot and Agent Bridge are Pro features of the direct download only.
-
-Teams of 5 or more can write to [info@haikotek.com](mailto:info@haikotek.com) about a team license.
+Pro adds unlimited cleaning, Make Room as often as you like, saved AI chat copies for every project, unlimited Freeze, hiding a found key in place, your own reclaim rules, and a short explanation on each row. Autopilot weekly check, stored weekly plans and Agent Bridge (after you confirm) are Pro features of the direct download only.
 
 ## Privacy
 
-Scanning and cleaning run on your Mac. Your files, file names, and scan results are never uploaded. There is no account, no analytics, no advertising, and no tracking.
+Scanning and cleaning run on your Mac. Your files, file names and scan results are never uploaded. There is no account, no analytics, no advertising and no tracking.
 
-The app may download a short product notice in your language, and it sends feedback only if you choose to. The direct download also does a license check that you start; no project files are sent. App Store purchases are verified by StoreKit on your Mac.
+The app may download a short product notice in your language, and it sends feedback only if you choose to. The App Store version never asks for Full Disk Access; it asks once for the Home folder. The direct download also does a license check that you start, and a daily check of a version file that contains nothing about you. No project files are sent. App Store purchases are verified by StoreKit on your Mac.
 
 Full details: [Privacy Policy](https://haikosclean.haikotek.com/privacy).
 
@@ -132,10 +141,11 @@ The Mac App Store version is licensed under [Apple's Licensed Application End Us
 ## Links
 
 - [Product site](https://haikosclean.haikotek.com)
+- [Guides](https://haikosclean.haikotek.com/blog)
 - [Pricing](https://haikosclean.haikotek.com/pro)
 - [Privacy Policy](https://haikosclean.haikotek.com/privacy)
 - [Terms](https://haikosclean.haikotek.com/terms)
 - [Support](https://haikosclean.haikotek.com/support)
-- [Mac App Store](https://apps.apple.com/app/id6823184912)
+- [Mac App Store](https://apps.apple.com/app/haikos-clean/id6823184912)
 - [Haikotek](https://haikotek.com/en)
 - Email: [info@haikotek.com](mailto:info@haikotek.com)
