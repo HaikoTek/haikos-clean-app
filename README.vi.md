@@ -4,7 +4,7 @@
 
 Bạn xem từng mục trước. Hầu hết lần dọn đều chuyển vào Thùng rác, nên nếu chọn nhầm vẫn lấy lại được từ Khôi phục.
 
-![Trang chính Haikos Clean 1.1.0: nút Quét máy này, thẻ gợi ý dọn cache tự tạo lại được, và các mức Dọn đủ chỗ 10, 20, 50 GB. Dữ liệu mẫu, không phải máy thật.](docs/screenshot-vi.png)
+![Trang chính Haikos Clean 1.1.2: quét máy, dọn cache tự tạo lại được, và giải phóng 10, 20 hoặc 50 GB chỉ với một lần bấm. Dữ liệu mẫu, không phải máy thật.](docs/screenshot-vi.png)
 
 Haikos Clean do [Haikotek](https://haikotek.com/en) làm ra. App chạy trên **Mac dùng Apple silicon** và **macOS 12 Monterey trở lên**. Trang này mô tả phiên bản **1.1.0**. App có trên [Mac App Store](https://apps.apple.com/app/haikos-clean/id6823184912). Kho này chỉ dùng để **phát hành và theo dõi issue**; mã nguồn không được công bố ở đây.
 
