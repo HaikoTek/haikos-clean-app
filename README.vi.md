@@ -2,106 +2,98 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/images/hero-dark-vi.png">
     <source media="(prefers-color-scheme: light)" srcset="docs/images/hero-light-vi.png">
-    <img src="docs/images/hero-light-vi.png" width="900" alt="Haikos Clean, ứng dụng dọn ổ đĩa cho lập trình viên trên macOS. Trang chính sau khi quét cho thấy lấy lại được 28,3 GB an toàn. Dữ liệu mẫu.">
+    <img src="docs/images/hero-light-vi.png" width="900" alt="Haikos Clean — Know your disk. Keep what matters. Dữ liệu mẫu, không phải máy thật.">
   </picture>
 </p>
 
 # Haikos Clean
 
-Haikos Clean là ứng dụng giúp lập trình viên giải phóng dung lượng trên máy Mac. App tìm cache, thư mục build, phiên chat cũ của AI agent và model AI chạy trên máy mà Cursor, Claude Code, Codex, Xcode, npm hay Docker để lại, giải thích từng mục là gì, và chỉ chuyển vào Thùng rác những gì bạn chọn.
+**Know your disk. Keep what matters.**
 
-Phiên bản 1.1.3. Tải miễn phí. Chạy trên Mac Apple silicon và Intel, macOS 12 Monterey trở lên. Do [Haikotek](https://haikotek.com/en) phát triển.
+Haikos Clean là ứng dụng macOS giúp bạn nhìn rõ mọi thứ đang chiếm dung lượng ổ cứng—cache ứng dụng và trình duyệt, media từ app chat, file lớn/trùng lặp, bộ cài cũ, thư mục build của lập trình viên và model AI chạy trên máy—và chỉ chuyển vào Thùng rác những mục bạn chủ động chọn.
 
-[Tải trên Mac App Store](https://apps.apple.com/app/haikos-clean/id6823184912) | [Tải trực tiếp](https://github.com/HaikoTek/haikos-clean-app/releases/latest) | [Trang chủ](https://haikosclean.haikotek.com/vi) | [English](README.md)
+Tải về miễn phí. Chạy trên Apple silicon và Intel Mac từ **macOS 12 Monterey trở lên**. Phát triển bởi [Công ty TNHH HaikoTek](https://haikotek.com/en).
 
-Kho này dùng để phát hành bản cài và nhận báo lỗi. Mã nguồn của app không được công bố ở đây.
+[Tải trên Mac App Store](https://apps.apple.com/app/haikos-clean/id6823184912) | [Tải trực tiếp (Direct)](https://github.com/HaikoTek/haikos-clean-app/releases/latest) | [Trang web](https://haikosclean.haikotek.com/vi) | [English](README.md)
 
-## Vì sao dân lập trình cần nó
+Kho này chỉ dùng cho **phát hành bản cài và theo dõi issue**; mã nguồn không được công bố tại đây.
 
-Máy Mac dùng để code đầy rất nhanh, mà phần lớn lại chẳng phải việc của bạn: `node_modules` trong những dự án mấy tháng chưa mở, DerivedData của Xcode, simulator, cache của trình quản lý gói, dữ liệu Docker, và hàng chục GB do công cụ AI bỏ lại. macOS gom phần lớn số này vào mục "Dữ liệu hệ thống", nhìn vào cũng không biết là gì.
+## Tính năng chính
 
-Haikos Clean quét những tệp đó, gom theo dự án và công cụ, rồi nói rõ bằng lời dễ hiểu:
+Ổ cứng máy Mac đầy rất nhanh và phần lớn không phải dữ liệu bạn làm việc hằng ngày: `node_modules` trong các dự án lâu ngày không mở, Xcode `DerivedData` và Simulator, cache package, dữ liệu Docker, media chat và hàng chục GB dữ liệu thừa từ công cụ AI bị macOS gom chung vào "System Data".
 
-- mục này là gì, công cụ nào tạo ra
-- chiếm bao nhiêu dung lượng
-- dọn đi thì mất gì
-- có tự tạo lại được không
+Haikos Clean quét cục bộ ngay trên máy Mac, gom nhóm theo nguồn và dự án, đồng thời giải thích rõ từng mục:
 
-Bạn chưa xác nhận thì chưa có gì bị chuyển đi.
+- mục đó là gì và do công cụ nào tạo ra
+- đang chiếm bao nhiêu dung lượng
+- nếu xoá sẽ mất gì và có tự tạo lại được không
 
-## App dọn được gì
+Không có tệp nào bị di chuyển cho tới khi bạn xác nhận.
 
-**Công cụ lập trình AI**
+**Overview, Ask Haikos, Storage Map & Make Room**
 
-- Cache và log, worktree đã xong, chat cũ, hook và cấu hình MCP mồ côi của Cursor, Claude Code, Codex, Windsurf, Gemini CLI, Copilot CLI, Qwen Code và nhiều công cụ AI khác
-- Model AI tải từ Hugging Face và LM Studio, có trong danh sách nhưng không bao giờ được đánh dấu sẵn
-- Model Ollama chỉ hiện dung lượng, kèm lệnh `ollama rm` để bạn tự chạy, vì các model Ollama dùng chung tệp với nhau
+- **Overview & Live Scan**: Hiển thị rõ **Safe to free now** và **Found in total** ngay khi mở, kèm tiến độ quét trực tiếp theo từng nguồn và nút Pause/Stop.
+- **Ask Haikos**: Hỏi bằng ngôn ngữ tự nhiên (hoặc gõ `@` / `/`) để tìm nhanh cache, media chat, thư mục build cũ hay file lớn—xử lý hoàn toàn cục bộ trên Mac.
+- **Storage Map**: Bản đồ treemap trực quan cho thấy dung lượng đi đâu giữa cache, bản sao lưu, media, System Data và các dự án.
+- **Make Room**: Chọn mục tiêu dung lượng cần giải phóng; Haikos ưu tiên các mục tự tạo lại an toàn nhất và ghi nhớ những gì bạn đã khôi phục trước đó.
 
-**Xcode và iOS**
+**Chăm sóc máy Mac hằng ngày**
 
-- DerivedData, SwiftUI Previews, Device Support, archive và Simulator iOS
-- Archive của những bản bạn đã phát hành luôn được khoá lại
-- Simulator và archive nằm 7 ngày trong Lưới an toàn rồi mới bị xoá
+- **Library**: Rà soát Desktop & Downloads, lọc file dung lượng lớn, file trùng lặp và bộ cài `.dmg` / `.pkg` cũ.
+- **Apps & Leftovers**: Gỡ ứng dụng kèm các file sót lại, xem bản cập nhật hiện có và quản lý Login Items.
+- **Mac Health**: Theo dõi tình trạng ổ đĩa, RAM, CPU và Thùng rác ngay trong app và trên menu bar.
+- **Undo & Restore**: Mọi mục xoá đều vào Thùng rác trước, kèm dòng thời gian Undo để khôi phục dễ dàng.
 
-**JavaScript, Python, Rust và mobile**
+**Công cụ lập trình & Không gian làm việc AI**
 
-- `node_modules` trong dự án đang nghỉ, cùng cache của npm, pnpm, Yarn và Bun
-- Kết quả build như `.next`, `.turbo` và `dist`
-- Cache pip và môi trường ảo Python (`.venv`)
-- Cache registry của Cargo và thư mục `target` của Rust
-- Cache Gradle, system image Android, NDK và máy ảo Android
-- Cache CocoaPods và thư mục `Pods`, cache pub của Flutter, cache Homebrew
+- **Công cụ AI & model cục bộ**: Cache, worktree đã xong và lịch sử chat của Cursor, Claude Code, Codex, Windsurf, Gemini CLI, Copilot CLI và các công cụ AI khác; model cục bộ từ Hugging Face và LM Studio (chỉ liệt kê, không tự tích sẵn); model Ollama hiển thị dung lượng kèm lệnh `ollama rm` để bạn chủ động chạy.
+- **Projects**: Dọn các thư mục tự tạo lại (`node_modules`, `target`, `.venv`, `.build`, `.next`, `.turbo`, `dist`, `Pods`) ở các dự án lâu ngày không mở, giữ nguyên mã nguồn và các dự án đang mở trong editor.
+- **Xcode, iOS & Android**: `DerivedData`, SwiftUI Previews, Device Support, archive không bị khoá, iOS Simulators, Gradle cache, Android NDK và AVD.
+- **Cache package & Docker**: npm, pnpm, Yarn, Bun, Cargo, pip, CocoaPods, Flutter và Homebrew; hiển thị lệnh dọn Docker chính thức (`Docker.raw` không bao giờ bị chuyển vào Thùng rác).
 
-**Docker**
+## Cách Haikos Clean bảo vệ máy Mac của bạn
 
-- Cho biết Docker đang chiếm bao nhiêu chỗ, kèm lệnh chính thức của Docker để giải phóng
-- `Docker.raw`, tệp ổ đĩa mà Docker Desktop dùng, không bao giờ bị di chuyển
-- Image Docker do chính Docker xoá nên không lấy lại được. Lần nào app cũng hỏi bạn trước.
+- **Xem trước rồi mới dọn.** Mỗi mục đều hiển thị đường dẫn, dung lượng và cơ chế tự tạo lại. Không có gì thay đổi trước khi bạn xác nhận.
+- **Không bao giờ đưa vào danh sách dọn:** mã nguồn dự án, thư mục `.git`, file `.env`, khoá SSH và GPG, macOS Keychains và thông tin xác thực cloud.
+- **Tôn trọng dự án đang mở.** Các dự án đang mở trong editor hoặc coding agent sẽ được bỏ qua.
+- **Vào Thùng rác trước, khôi phục miễn phí.** Mọi lần dọn đều đi qua Thùng rác kèm biên nhận để bạn khôi phục từ Undo history trên mọi gói.
+- **Protect.** Phát hiện file API key hoặc key bị lộ trong lịch sử chat AI cục bộ bằng dấu vân tay ngắn (hỗ trợ khoá Touch ID) và hỗ trợ chuyển key vào macOS Keychain. File key không bao giờ bị đưa ra để dọn.
 
-**Màn hình nền và Tải về**
+## Ảnh chụp màn hình
 
-- Tệp lớn, tệp cũ và bộ cài không còn dùng tới, chỉ chuyển đi khi bạn chọn
-
-## App giữ an toàn cho máy bạn thế nào
-
-- **Xem trước rồi mới dọn.** Bảng xem lại liệt kê từng mục với đường dẫn đầy đủ, dung lượng và cách nó tự tạo lại. Bạn chưa xác nhận thì chưa có gì bị chuyển đi.
-- **Không bao giờ đưa ra để dọn:** mã nguồn, thư mục `.git`, tệp `.env`, khoá SSH và GPG, Keychain và thông tin đăng nhập dịch vụ đám mây.
-- **Không đụng vào việc đang làm.** Dự án đang mở trong trình soạn thảo hoặc agent lập trình sẽ được bỏ qua.
-- **Vào Thùng rác, lấy lại được.** Mỗi lần dọn đều có biên nhận. Bạn lấy lại cả lần dọn hoặc chỉ một mục trong Lịch sử hoàn tác. Khôi phục miễn phí ở mọi gói.
-- **Cẩn thận với chat AI.** Chat không tự tạo lại được, nên app gợi ý lưu một bản sao trước, có che key.
-- **Key được giữ kín.** Mục Bảo vệ liệt kê tệp khoá và key lỡ dán vào chat AI bằng một dấu vân tay ngắn, không bao giờ hiện giá trị. Bạn có thể khoá danh sách này bằng Touch ID.
-
-## Giao diện
-
-Mọi màn hình dưới đây dùng dữ liệu mẫu.
+Toàn bộ ảnh dưới đây sử dụng dữ liệu mẫu.
 
 <p align="center">
-  <img src="docs/screenshot-vi.png" width="800" alt="Trang chính sau khi quét: lấy lại được 28,3 GB an toàn, có thanh dung lượng ổ đĩa và các thẻ phần còn lại, app ít khi mở, sức khoẻ máy. Dữ liệu mẫu.">
+  <img src="docs/screenshot-vi.png" width="800" alt="Overview: nhìn rõ dung lượng an toàn có thể giải phóng ngay và xem trước từng mục trước khi dọn. Dữ liệu mẫu.">
 </p>
 
 <p align="center">
-  <img src="docs/images/projects-vi.png" width="800" alt="Màn Dự án: 8 dự án trên máy, công cụ để lại 34,3 GB, liệt kê các thư mục build như node_modules, target và .venv theo đường dẫn và dung lượng. Dữ liệu mẫu.">
+  <img src="docs/images/clean-review-vi.png" width="800" alt="Ask Haikos: hỏi bằng ngôn ngữ tự nhiên để tìm cache, dữ liệu chat, file lớn hay thư mục build cũ ngay trên Mac. Dữ liệu mẫu.">
 </p>
 
 <p align="center">
-  <img src="docs/images/ai-tools-vi.png" width="800" alt="Màn Công cụ AI: 12,3 GB từ 12 công cụ AI, gồm bộ đệm, nhánh làm việc đã xong, chat cũ và hook mồ côi của Cursor, Claude Code, Codex và các công cụ khác. Dữ liệu mẫu.">
+  <img src="docs/images/projects-vi.png" width="800" alt="Projects: dọn các thư mục build tự tạo lại được mà vẫn giữ nguyên mã nguồn. Dữ liệu mẫu.">
 </p>
 
 <p align="center">
-  <img src="docs/images/clean-review-vi.png" width="800" alt="Xem lại trước khi dọn: giải phóng khoảng 28,3 GB, chuyển vào Thùng rác, mỗi mục ghi rõ cách tự tạo lại, có nút Huỷ và nút Chuyển vào Thùng rác. Dữ liệu mẫu.">
+  <img src="docs/images/ai-tools-vi.png" width="800" alt="AI Tools: quản lý lịch sử chat AI, cache và model cục bộ từ Hugging Face, LM Studio và Ollama. Dữ liệu mẫu.">
 </p>
 
 <p align="center">
-  <img src="docs/images/restore-vi.png" width="800" alt="Lịch sử hoàn tác: đã dọn 10,5 GB trong 30 ngày qua, mỗi lần dọn có nút Lấy lại và số ngày còn lại trong Lưới an toàn. Dữ liệu mẫu.">
+  <img src="docs/images/restore-vi.png" width="800" alt="Undo history: mọi thứ đều vào Thùng rác trước kèm tuỳ chọn khôi phục rõ ràng. Dữ liệu mẫu.">
 </p>
 
 ## Cài đặt
 
-**Yêu cầu:** macOS 12 Monterey trở lên, máy Mac Apple silicon hoặc Intel.
+**Yêu cầu:** macOS 12 Monterey trở lên. Tải về miễn phí.
 
 ### Mac App Store
 
-[Tải Haikos Clean trên Mac App Store](https://apps.apple.com/app/haikos-clean/id6823184912). Bản App Store không bao giờ xin Toàn quyền truy cập ổ đĩa, chỉ hỏi bạn chọn thư mục Home một lần.
+[Tải trên Mac App Store](https://apps.apple.com/app/haikos-clean/id6823184912)
+
+### Tải trực tiếp (Direct download)
+
+Tải file `.dmg` universal (Apple silicon + Intel) đã ký Developer ID và Apple notarize từ [bản phát hành mới nhất](https://github.com/HaikoTek/haikos-clean-app/releases/latest), mở ra và kéo **Haikos Clean** vào Applications. Kiểm tra cập nhật qua **Haikos Clean → Check for Updates…**.
 
 ### Homebrew
 
@@ -109,86 +101,54 @@ Mọi màn hình dưới đây dùng dữ liệu mẫu.
 brew install --cask haikotek/tap/haikos-clean
 ```
 
-Cập nhật bằng `brew upgrade --cask haikos-clean`, gỡ bằng `brew uninstall --cask haikos-clean`.
+Cập nhật bằng `brew upgrade --cask haikos-clean`.
 
-### Tải trực tiếp
+Khi cài qua Homebrew, lệnh `haikos` cũng được thêm vào `PATH`. `haikos clean` in ra kế hoạch dọn rồi thoát mà không xoá gì; thêm `--yes` nếu muốn chạy thật. Docker không nằm trong kế hoạch này.
 
-Tải tệp `.dmg` đã ký và được Apple notarize ở [bản phát hành mới nhất](https://github.com/HaikoTek/haikos-clean-app/releases/latest), mở ra rồi kéo Haikos Clean vào Applications. App tự kiểm tra bản mới (Haikos Clean > Kiểm tra bản cập nhật) và chỉ cài bản cập nhật có chữ ký của Haikotek.
+## Bản Free và Pro
 
-Bản App Store và bản tải trực tiếp là cùng một app. Mỗi cửa hàng mua riêng.
+Cả hai bản đều có quét máy, dọn vào Thùng rác trước, Undo/Restore, thư mục bảo vệ, Protect, Storage Map, Mac Health trên menu bar và rà soát Desktop & Downloads.
 
-## Dòng lệnh
+Pro là **mua một lần**, không phải thuê bao và không gia hạn, đi kèm **14 ngày dùng thử Pro** tự kết thúc và không tự trừ tiền. Xem giá mới nhất tại [trang bảng giá](https://haikosclean.haikotek.com/vi/pro).
 
-Khi cài bằng Homebrew, lệnh `haikos` có sẵn trên `PATH`.
+| | Mac App Store | Tải trực tiếp (Direct) |
+| --- | --- | --- |
+| Bản Free | 3 lần quét/tháng, dọn tối đa 5 GB mỗi 30 ngày gần nhất | 3 lần quét/tháng, dọn tối đa 5 GB mỗi 30 ngày gần nhất |
+| Giá Pro | $19.99 mua một lần (giá Mỹ; Apple hiển thị theo tiền tệ khu vực) | $19 mua một lần |
+| Bản quyền | Mọi máy Mac dùng chung Apple Account + Family Sharing (tối đa 5 thành viên) | Tối đa 3 máy Mac, không gia hạn |
+| Dùng thử | 14 ngày, một lần cho mỗi Apple Account | 14 ngày, một lần cho mỗi máy |
 
-```bash
-haikos scan            # liệt kê những gì tìm thấy
-haikos clean           # in kế hoạch rồi thoát, không xoá gì
-haikos clean --yes     # chạy kế hoạch
-```
-
-Docker không bao giờ nằm trong kế hoạch đó. `haikos mcp` cho agent lập trình hỏi xem dọn gì là an toàn, qua bốn công cụ chỉ đọc. Agent hỏi được, nhưng không xoá được.
-
-## Miễn phí và Pro
-
-App tải miễn phí. Gói miễn phí có 3 lần quét đầy đủ mỗi tháng và 5 GB dọn dẹp mỗi 30 ngày, giống nhau trên App Store và bản tải trực tiếp. Lần dọn đầu tiên luôn chạy trọn vẹn. Khôi phục, thư mục được bảo vệ, danh sách Key bí mật và dự báo ổ đĩa trên thanh menu vẫn miễn phí.
-
-Pro bỏ mọi giới hạn và thêm các tính năng như dọn Docker và pnpm, lưu bản sao chat cho mọi dự án, và Autopilot ở bản tải trực tiếp. Pro mua một lần, không phải gói thuê bao, và bản nào cũng được dùng thử miễn phí 14 ngày. Xem giá hiện tại ở [trang giá](https://haikosclean.haikotek.com/vi/pro).
+Giao dịch gắn với từng kênh phát hành: mua trên App Store mở khoá bản Mac App Store; bản quyền Direct mở khoá bản Direct / Homebrew.
 
 ## Quyền riêng tư
 
-Quét và dọn đều chạy ngay trên máy Mac của bạn. Tệp, tên tệp và kết quả quét không bao giờ bị tải lên. Không cần tài khoản, không analytics, không theo dõi. Mục Cài đặt > Mạng liệt kê mọi kết nối app tạo ra. Đọc thêm [Chính sách quyền riêng tư](https://haikosclean.haikotek.com/vi/privacy).
+Mọi thao tác quét và dọn đều chạy cục bộ trên máy Mac. File, đường dẫn và kết quả quét không được tải lên máy chủ. Không cần tài khoản, không analytics, không quảng cáo và không theo dõi.
 
-## Câu hỏi thường gặp
+Bản Mac App Store chạy hoàn toàn trong App Sandbox của Apple và không yêu cầu Full Disk Access. Bản Direct chỉ kiểm tra bản quyền khi bạn chủ động kích hoạt và kiểm tra tệp phiên bản tĩnh để báo cập nhật.
 
-**Haikos Clean là gì?**
-Ứng dụng dọn máy Mac dành cho lập trình viên. App tìm cache, thư mục build, phần thừa của công cụ AI và model chạy trên máy do công cụ lập trình để lại, rồi chuyển những mục bạn chọn vào Thùng rác.
+Chi tiết đầy đủ: [Chính sách quyền riêng tư](https://haikosclean.haikotek.com/vi/privacy).
 
-**Xoá `node_modules` bằng Haikos Clean có an toàn không?**
-Có, với những dự án bạn không còn làm. Thư mục được chuyển vào Thùng rác, và `npm install` sẽ tạo lại khi bạn mở dự án. Dự án đang mở trong trình soạn thảo sẽ được bỏ qua.
+## Báo lỗi & Hỗ trợ
 
-**Có dọn được DerivedData của Xcode không?**
-Được. DerivedData là thư mục build của Xcode. Lần build sau Xcode tự tạo lại, chỉ chậm hơn một chút ở lần đó.
+Vui lòng [mở một issue mới](https://github.com/HaikoTek/haikos-clean-app/issues/new) kèm phiên bản app (**Haikos Clean → About Haikos Clean**), phiên bản macOS, kênh cài đặt (Mac App Store, Direct hay Homebrew) và các bước tái hiện lỗi. Không dán API key, nội dung file `.env`, mã bản quyền hay toàn bộ lịch sử chat vào issue.
 
-**App có xoá code, `.git` hay tệp `.env` của tôi không?**
-Không. Mã nguồn, thư mục `.git`, tệp `.env`, khoá SSH và GPG, Keychain và thông tin đăng nhập dịch vụ đám mây không bao giờ được đưa ra để dọn.
+Bạn cũng có thể dùng **Send feedback** trong app, xem [Trang hỗ trợ](https://haikosclean.haikotek.com/vi/support), hoặc gửi email về [info@haikotek.com](mailto:info@haikotek.com).
 
-**Dọn xong mà dung lượng trống không đổi?**
-Đồ trong Thùng rác vẫn chiếm chỗ. Khi đã chắc chắn, hãy dọn sạch Thùng rác. Sau bước đó thì không khôi phục được nữa.
+## Bản quyền
 
-**App có tải tệp của tôi lên mạng không?**
-Không. Mọi thứ chạy trên máy Mac của bạn.
+Haikos Clean là phần mềm độc quyền của **Công ty TNHH HaikoTek** (HaikoTek Company Limited). Kho này chỉ lưu các bản phát hành và theo dõi issue, không chứa mã nguồn.
 
-**Pro có phải trả tiền hằng tháng không?**
-Không. Pro mua một lần, cả trên Mac App Store lẫn bản tải trực tiếp.
-
-**Haikos Clean có phải mã nguồn mở không?**
-Không. Đây là ứng dụng độc quyền. Kho này chỉ dùng để phát hành và nhận báo lỗi.
-
-## Báo lỗi
-
-[Mở một issue](https://github.com/HaikoTek/haikos-clean-app/issues/new) và ghi kèm:
-
-- phiên bản app (Haikos Clean > Giới thiệu Haikos Clean)
-- phiên bản macOS
-- bạn cài app từ đâu: Mac App Store, tải trực tiếp hay Homebrew
-- các bước để lỗi xuất hiện lại, và bạn mong đợi điều gì
-
-Đừng dán key, nội dung tệp `.env`, mã giấy phép hay toàn bộ nội dung chat.
-
-Có câu hỏi hoặc ý tưởng, bạn dùng Gửi góp ý trong app hoặc email [info@haikotek.com](mailto:info@haikotek.com).
+Bản Mac App Store tuân theo [Apple Standard EULA](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/). Bản Direct tuân theo [Điều khoản sử dụng](https://haikosclean.haikotek.com/vi/terms) và [Chính sách hoàn tiền](https://haikosclean.haikotek.com/vi/refund).
 
 ## Liên kết
 
-- [Trang chủ](https://haikosclean.haikotek.com/vi)
-- [Bài hướng dẫn](https://haikosclean.haikotek.com/vi/blog)
-- [Hỗ trợ](https://haikosclean.haikotek.com/vi/support)
+- [Trang sản phẩm](https://haikosclean.haikotek.com/vi)
+- [Bản phát hành mới nhất](https://github.com/HaikoTek/haikos-clean-app/releases/latest)
+- [Hướng dẫn & Blog](https://haikosclean.haikotek.com/vi/blog)
 - [Bảng giá](https://haikosclean.haikotek.com/vi/pro)
 - [Chính sách quyền riêng tư](https://haikosclean.haikotek.com/vi/privacy)
-- [Điều khoản](https://haikosclean.haikotek.com/vi/terms) và [Chính sách hoàn tiền](https://haikosclean.haikotek.com/vi/refund)
-- [Ghi chú phát hành 1.1.3](docs/releases/v1.1.3.md) và [tất cả bản phát hành](https://github.com/HaikoTek/haikos-clean-app/releases)
+- [Điều khoản sử dụng](https://haikosclean.haikotek.com/vi/terms)
+- [Hỗ trợ](https://haikosclean.haikotek.com/vi/support)
 - [Mac App Store](https://apps.apple.com/app/haikos-clean/id6823184912)
-
-## Giấy phép
-
-Haikos Clean là phần mềm độc quyền của CÔNG TY TNHH HAIKOTEK. Bản Mac App Store tuân theo [Thoả thuận cấp phép người dùng cuối của Apple](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/). Bản tải trực tiếp tuân theo [Điều khoản](https://haikosclean.haikotek.com/vi/terms) trên trang chủ.
+- [HaikoTek](https://haikotek.com/en)
+- Email: [info@haikotek.com](mailto:info@haikotek.com)
